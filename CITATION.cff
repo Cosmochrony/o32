@@ -1,4 +1,5 @@
 cff-version: 1.2.0
+version: "2.1"
 message: "If you cite this work, please use the metadata from this file."
 title: "Limits of a Colour-Triplet Capacity Diagnostic on Heis_3(Z/qZ): Exact Unit-Scaling Invariance of the O12 Profile"
 type: software

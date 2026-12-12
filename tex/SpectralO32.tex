@@ -6,7 +6,7 @@
 \hypersetup{
   pdftitle={Limits of a Colour-Triplet Capacity Diagnostic on Heis3(Z/qZ): Exact Unit-Scaling Invariance of the O12 Profile},
   pdfauthor={J\'er\^ome Beau},
-  pdfsubject={O32, version 2.0},
+  pdfsubject={O32, version 2.1},
   pdfkeywords={Heisenberg group, Weil representation, BFS capacity, null control, unit scaling}
 }
 \usepackage{doi}
@@ -39,36 +39,36 @@ Exact Unit-Scaling Invariance of the O12 Profile}
 Independent Researcher, Paris, France\\
 \texttt{jerome.beau@cosmochrony.org}}
 
-\date{2026}
+\date{2026\\[2pt]\small Version 2.1}
 
 \begin{document}
 
   \maketitle
 
   \begin{abstract}
-    Version~2.0 replaces version~1.5 and invalidates its interpretation.
-    Version~1.5 presented an inter-triplet variance ratio $\Rvar$, the slope relation
-    $\dtri\approx3\delta_c$ and the numerical rank of a $3\times3$ covariance as a test of
-    hypothesis~$\Hcolor$, and read the outcome as support for an $\mathrm{SU}(3)$ colour structure.
-    We show that this diagnostic cannot test~$\Hcolor$.
+    We study an inter-triplet variance ratio $\Rvar$, the slope relation
+    $\dtri\approx3\delta_c$ and the numerical rank of a $3\times3$ covariance.
+    We show that these observables cannot test hypothesis~$\Hcolor$ or support an
+    $\mathrm{SU}(3)$ colour interpretation.
     The O12 three-character capacity profile is exactly invariant under multiplication of the
     whole character block by any unit $\lambda$ of $\Zq$: each fingerprint vector is a single
     Fourier character, rank increments count distinct frequencies, and $\lambda$ permutes them.
     Under the sampling law of the campaign, the profile attached to a character $c$ therefore has
     the same distribution for every $c\neq0$, with no correction term and no role for cube roots
     of unity.
-    The three version-1.5 observables consequently have laws independent of the characters
+    The three observables consequently have laws independent of the characters
     tested: colour triplets, conjugate pairs and arbitrary triples are indistinguishable, as null
     controls at $q=61$ and $q=151$ confirm.
     The relation $\dtri\approx3\delta_c$ is an identity of least-squares fitting, and the
     rank-one covariance reflects identically distributed profiles.
     The stored campaign is reproduced exactly; rebuilt on shells unaffected by rank saturation,
     the calibration gives comparable ratios for all three kinds of character sets.
-    The equalities that version~1.5 read as colour levels survive only as special cases without
+    The pointwise, averaged and effective equalities are special cases without
     colour content: the pointwise equality across a colour orbit is the case $\lambda=\omega$ of the
     invariance, and under the campaign sampling law every character has the same law of profiles, so the
     averaged equality holds exactly and the effective one in law, for every pair of characters.
-    Their reading as levels of~$\Hcolor$, version~1.5's Proposition~1, the attribution to O31, and the
+    Their reading as levels of~$\Hcolor$, the claimed $O(q^{-1})$ averaged correction,
+    the attribution to O31, and the
     $\mathrm{SU}(3)$, quark, baryon, confinement and $\beta^{*}$ readings are withdrawn.
     Hypothesis~$\Hcolor$ is neither confirmed nor refuted: it is not testable with this observable.
   \end{abstract}
@@ -81,63 +81,41 @@ Independent Researcher, Paris, France\\
   \tableofcontents
   \clearpage
 
-  \section{Status of this version}
+  \section{Scope and diagnostic status}
   \label{sec:status}
 
-  Version~1.5 of this record~\cite{Beau2026a36v15} reported a numerical campaign on
-  $\Heis(\Zq)$ for $q\in\{61,151,211,307\}$, with controls $q\in\{29,101\}$, and presented
-  it as a test of hypothesis~$\Hcolor$ (colour-triplet co-admissibility) in the sense of
-  O31~\cite{Beau2026a35}.
-  O31 has since been replaced by a withdrawal notice: its colour-triplet co-admissibility,
-  arithmetic criterion and every gauge-group derivation are withdrawn.
-  The present version does not repair the version-1.5 conclusions.
-  It explains why the diagnostic used there could not have tested~$\Hcolor$, and makes that
-  explanation its central result.
+  The numerical campaign on $\Heis(\Zq)$ uses $q\in\{61,151,211,307\}$,
+  with controls $q\in\{29,101\}$.
+  Its observables do not test hypothesis~$\Hcolor$ (colour-triplet co-admissibility).
+  O31~\cite{Beau2026a35} is a withdrawal notice and supplies no colour-triplet,
+  arithmetic or gauge-group derivation.
 
-  \paragraph{Withdrawn from version~1.5.}
-  \begin{enumerate}
-    \item The claim that the campaign tests, confirms or numerically supports~$\Hcolor$, and the
-    verdict ``$\Hcolor$ passes'' attached to the criterion $R\leq3$.
-    \item Proposition~1 of version~1.5 (averaged colour co-admissibility up to $O(q^{-1})$) and
-    the prediction $\Rvar\propto q^{-1}$.
-    The exact statement is Corollary~\ref{cor:law} below: equality in law, hence of mean profiles,
-    for every pair of characters under the sampling law~$\mathcal L$, with no correction term and no
-    colour content.
-    \item The reading of three equalities as levels of~$\Hcolor$.
-    The \emph{pointwise} equality $\sigma_{\mathbf c}=\sigma_{\omega\mathbf c}$ across a colour orbit is
-    proved here, for each block, as the case $\lambda=\omega$ of Theorem~\ref{thm:invariance}.
-    The \emph{averaged} equality of expected profiles holds exactly by Corollary~\ref{cor:law}.
-    The \emph{effective} level asked for equal decay exponents in the $q\to\infty$ limit; by
-    Corollary~\ref{cor:law} the exponent fitted to a mean profile has the same law for every
-    character at every~$q$, so any limit in law is common to all characters, and so is a deterministic
-    limit if there is one.
-    The first statement holds for every unit, the other two for every pair of characters under the
-    sampling law~$\mathcal L$, so none of them is a colour level.
-    Withdrawn are their reading as levels of~$\Hcolor$, the rank level, their attribution to O31,
-    and every statement that the $\mathrm{SU}(3)$ identification on the standard Cayley graph is
-    analytically established.
-    \item The additive-structure reading of $\dtri\approx3\delta_c$ as a prediction confirmed by
-    the data (Proposition~\ref{prop:ols}).
-    \item The evidential weight given to the numerical rank of $\Ccol$ (Remark~\ref{rmk:ccol}).
-    \item The physical interpretation: individual sectors as colour charges, quark quantum
-    numbers, colour triplets as baryon pre-images, structural confinement and the tower of
-    non-injective projections.
-    \item The open problem ``transfer chain $\dtri\to\alpha_s$'' as an analogue of
-    $\delta_{\mathrm{pair}}\to\beta^{*}\to m_e:m_\mu:m_\tau$.
-    O6 derives only the inequality $\beta\leq1/(\alpha+\tfrac12)$ and gives a countermodel to
-    equality~\cite{Beau2026a10}, so no such chain is available.
-    Version~1.5 also cited O24 where O25~\cite{Beau2026a29} was meant; that citation is
-    corrected.
-    \item The calibration values $\mathtt{ctrl\_ref}\in\{3.81,\,1.657,\,2.04\}\times10^{-3}$ and the
-    ratios $R$ derived from them (Section~\ref{sec:calibration}).
-  \end{enumerate}
+  The exact unit-scaling invariance of the O12 profile (Section~\ref{sec:invariance})
+  implies equality in law under the specified campaign sampling law, hence equality of mean
+  profiles for every pair of characters with no $O(q^{-1})$ correction.
+  The pointwise equality across an order-three orbit is the special case $\lambda=\omega$
+  of this invariance; the equality in law of fitted exponents also holds at every $q$.
+  Any limit in law is therefore common to all characters, and so is a deterministic limit if it exists.
+  None of these equalities is a colour-specific level of~$\Hcolor$.
 
-  \paragraph{What replaces them.}
-  An exact invariance theorem for the O12 profile (Section~\ref{sec:invariance}), its
-  consequence for the law of the campaign observables, null controls, an exact reproduction of
-  the stored campaign, and a calibration rebuilt on usable shells
+  \paragraph{Unsupported physical readings.}
+  No conclusion that $\Hcolor$ passes a test, that $\Rvar\propto q^{-1}$, or that covariance
+  rank selects a colour representation follows from these observables.
+  The slope-additivity relation is an identity of least-squares fitting
+  (Proposition~\ref{prop:ols}), and covariance rank has the sampling and window limitations
+  of Remark~\ref{rmk:ccol}.
+  The colour-charge, quark, baryon, confinement, projection-tower and $\beta^*$ transfer
+  interpretations are withdrawn.
+  O6 supplies an inequality and a countermodel to its proposed equality~\cite{Beau2026a10};
+  it does not supply a transfer chain to masses.
+  The noise floors $\mathtt{ctrl\_ref}\in\{3.81,1.657,2.04\}\times10^{-3}$ and the ratios $R$
+  based on them mix conventions (Section~\ref{sec:calibration}) and are not diagnostic evidence.
+
+  \paragraph{Established result.}
+  The invariance theorem, its law consequence, null controls, exact reproduction of the stored
+  arrays and a calibration on usable shells specify the diagnostic's limits
   (Sections~\ref{sec:numerics}--\ref{sec:calibration}).
-  Earlier versions remain available in the record's version history for traceability.
+  Hypothesis~$\Hcolor$ itself is neither confirmed nor refuted.
 
   \section{Setup}
   \label{sec:setup}
@@ -180,17 +158,15 @@ Independent Researcher, Paris, France\\
 
   \subsection{The sampling law of the campaign}
 
-    For a character $c_1\in\Zqs$, the version-1.5 campaign draws $c_2,c_3$ independently and
+    For a character $c_1\in\Zqs$, the campaign draws $c_2,c_3$ independently and
     uniformly from $\Zqs$, rejecting draws with $c_1+c_2+c_3=0$.
     Write $\mathcal L_{c_1}$ for the resulting law of the block $\mathbf c=(c_1,c_2,c_3)$.
     The profile assigned to $c_1$ is the mean $\bar\sigma_{c_1}$ of $M=50$ independent profiles
     $\sigma_{\mathbf c}$ with $\mathbf c\sim\mathcal L_{c_1}$, each character using its own
     random stream.
-    A \emph{colour triplet} in version~1.5 is an orbit $(c,\omega c,\omega^2c)$ with $\omega$ a
+    A \emph{colour triplet} in the campaign is an orbit $(c,\omega c,\omega^2c)$ with $\omega$ a
     primitive cube root of unity and $q\equiv1\pmod3$; no two members are conjugate, since
     $\omega^k\neq-1$, and the members sum to zero because $1+\omega+\omega^2=0$.
-    The version-1.5 abstract used a different definition (sum zero plus non-conjugacy); the
-    campaign used the orbit definition.
 
   \section{Exact unit-scaling invariance}
   \label{sec:invariance}
@@ -260,9 +236,9 @@ Independent Researcher, Paris, France\\
   (Corollaries~\ref{cor:law}--\ref{cor:observables}) and the resulting limits of the diagnostic.
   The invariance holds for every unit and for each block separately, without any sampling
   hypothesis.
-  The case $\lambda=\omega$ is the version-1.5 colour orbit: the pointwise equality
-  $\sigma_{\mathbf c}=\sigma_{\omega\mathbf c}=\sigma_{\omega^2\mathbf c}$ that version~1.5 called
-  $\Hcolor_{\mathrm{pointwise}}$ is therefore proved, but it is not specific to cube roots of unity
+  The case $\lambda=\omega$ is the colour orbit: the pointwise equality
+  $\sigma_{\mathbf c}=\sigma_{\omega\mathbf c}=\sigma_{\omega^2\mathbf c}$
+  is therefore proved, but it is not specific to cube roots of unity
   and carries no colour content.
   The case $\lambda=-1$ is the conjugate pair $\{c,q-c\}$; neither case is distinguished from any
   other unit.
@@ -306,7 +282,7 @@ Independent Researcher, Paris, France\\
   profiles coincide.
   Within one prime, $\Rvar$ measures the finite-$M$ sampling dispersion of identically distributed
   means, so it cannot fail for colour triplets more often than for any other choice of characters:
-  the version-1.5 criterion could not discriminate.
+  the campaign criterion cannot discriminate.
   The numerical values of its ratios $R$ depended in addition on which reference value, among three
   computed under different conventions, was used for the control primes (Section~\ref{sec:calibration}).
   The pseudo-random streams are independent in the statistical sense used by the campaign; the
@@ -325,9 +301,9 @@ Independent Researcher, Paris, France\\
     design is a linear function of the response vector.
   \end{proof}
 
-  The deviations of 0.7--2.2\% between $\dtri$ and $3\bar\delta_c$ reported in version~1.5 do
+  The deviations of 0.7--2.2\% between $\dtri$ and $3\bar\delta_c$ in the stored campaign do
   not test any structure.
-  There, $\bar\delta_c$ was a mean of per-block fits over twelve characters, whereas $\dtri$
+  In that comparison, $\bar\delta_c$ was a mean of per-block fits over twelve characters, whereas $\dtri$
   fitted the product of three mean profiles, on windows that at $q=61$ held one or two shells
   (Section~\ref{sec:calibration}).
 
@@ -340,7 +316,7 @@ Independent Researcher, Paris, France\\
     $\mu$ over the window counted for the three profiles, and the other two are of the order of the
     sampling noise.
     Moreover, a covariance over $k$ shells has rank at most $k-1$: at $q=61$ the only finite
-    $\Ccol$ of version~1.5 came from two shells, so its rank one was forced.
+    $\Ccol$ in the stored campaign came from two shells, so its rank one was forced.
     Numerical rank one is therefore expected for every triple of characters, and the matrix carries
     no representation-theoretic content: no space $\tilde V_{\mathrm{color}}$ is constructed on
     which it would act.
@@ -349,7 +325,7 @@ Independent Researcher, Paris, France\\
   \section{Exact checks and null controls}
   \label{sec:numerics}
 
-  All checks use the version-2.0 scripts in \texttt{code/v2/} and the frequency-counting profile
+  All checks use the scripts in \texttt{code/v2/} and the frequency-counting profile
   \texttt{code/sigma\_freq.py}, which implements Lemma~\ref{lem:count}; they import the campaign's
   sampler, BFS and stored arrays, unchanged, from \texttt{code/v1.5-legacy/}.
 
@@ -366,14 +342,14 @@ Independent Researcher, Paris, France\\
     Cube roots of unity are excluded from the draw only to show that the invariance is not specific
     to them; Theorem~\ref{thm:invariance} covers them.
     \item[(E3)] \emph{Null control.}
-    With a protocol modelled on the campaign ($M=50$, version-1.5 windows), the four version-1.5
+    With a protocol modelled on the campaign ($M=50$, campaign windows), the four campaign
     colour triplets and twenty arbitrary triples containing no cube-root orbit give the
-    window-averaged ratios below, in units of $10^{-3}$ (the version-1.5 normalisation, population
+    window-averaged ratios below, in units of $10^{-3}$ (the campaign normalisation, population
     variance).
     The protocol differs from the campaign in four respects: every mean is zero-padded, $\Rvar$ is
     averaged over the whole window, all characters share one random stream, and the BFS runs to all
     shells.
-    The values are therefore not those of version~1.5 (whose $q=61$ value was the single shell
+    The values differ from the stored campaign (whose $q=61$ value was the single shell
     $n=2$), but the comparison between kinds of character sets is made under one protocol.
   \end{itemize}
 
@@ -407,18 +383,18 @@ Independent Researcher, Paris, France\\
     block profiles; \texttt{results\_o32\_controls.npz} holds, for $q\in\{29,101\}$, means
     zero-padded to the longest.
     Both are reproduced exactly.
-    The shipped pipeline zero-pads; the truncated means were produced by an earlier revision of it.
+    The shipped pipeline zero-pads; reproducing the truncated stored means requires the truncation
+    convention specified above.
 
-    Version~1.5 stated three different noise floors.
-    Recomputed with its own summary logic (mean pair-variance ratio over the control primes), they
+    The campaign has three reported noise-floor values.
+    Recomputed with the campaign summary logic (mean pair-variance ratio over the control primes), they
     correspond to three conventions:
     $3.81\times10^{-3}$ is $q\in\{29,101\}$ with zero-padded means;
     $1.657\times10^{-3}$ is the same two primes with truncated means;
-    $2.04\times10^{-3}$ is $q=29$ alone with $M=20$ and truncated means, a run that version~1.5
-    describes but did not store.
-    The ratios $R$ of the version-1.5 results table, also quoted in its abstract, used
-    $1.657\times10^{-3}$ and so compared truncated with truncated means; the abstract's comparison with
-    the noise floor and the ratios $R=0.90$, $0.19$, $0.42$ given in its body after the table used
+    $2.04\times10^{-3}$ is $q=29$ alone with $M=20$ and truncated means, an unstored run described in the campaign record.
+    The stored campaign ratios $R$ use
+    $1.657\times10^{-3}$ and compare truncated with truncated means; the alternative
+    ratios $R=0.90$, $0.19$, $0.42$ use
     $3.81\times10^{-3}$ and so compared truncated test means with zero-padded control means.
     The parameter table gave $M=20$ for $q=29$; the stored control used $M=50$.
 
@@ -432,8 +408,8 @@ Independent Researcher, Paris, France\\
     block that reaches rank $q$ at $n=1$ (149 of the 400 stored blocks do), one
     or two at $q=61$, four at $q=101$, six to eight at $q=151$, ten to twelve at $q=211$ and fifteen to
     nineteen at $q=307$ (Table~\ref{tab:rebuilt}).
-    The windows of the stored version-1.5 runs ($[2,3]$ for $q=29$, although the paper's table gave $[2,5]$;
-    $[2,8]$ for $q=61$) therefore lay mostly beyond saturation, and the version-1.5 value of $\Rvar$ at $q=61$
+    The stored-run windows ($[2,3]$ for $q=29$;
+    $[2,8]$ for $q=61$) therefore lay mostly beyond saturation, and the stored value of $\Rvar$ at $q=61$
     was the single shell $n=2$.
 
   \subsection{Rebuilt ratios}
@@ -446,13 +422,13 @@ Independent Researcher, Paris, France\\
     \]
     with the unbiased variance, so that sets of two and three characters are comparable.
     For each prime the table gives the mean over groups and, in parentheses, the range over groups.
-    Colour triplets are the four version-1.5 triplets; conjugate pairs are the four smallest pairs
+    Colour triplets are the four campaign triplets; conjugate pairs are the four smallest pairs
     $\{c,q-c\}$; arbitrary triples are twelve random triples containing no cube-root orbit, drawn with seed
     $20261119+q$.
     Characters already present in the campaign reuse their campaign streams (so a conjugate pair and a colour
     triplet sharing a character share its mean profile); characters new to the comparison use fresh streams,
     so the corresponding values depend on the seed.
-    At control primes the pairs are the version-1.5 control characters.
+    At control primes the pairs are the campaign control characters.
 
     \begin{table}[h]
       \centering
@@ -502,20 +478,20 @@ Independent Researcher, Paris, France\\
 
   The O12 three-character capacity profile is exactly invariant under scaling of the whole block
   by any unit of $\Zq$.
-  Under the version-1.5 sampling law, every character therefore carries the same distribution of
+  Under the campaign sampling law, every character therefore carries the same distribution of
   profiles, and the inter-triplet variance ratio, the slope relation and the covariance rank have
   laws that do not depend on which characters are compared.
-  The version-1.5 campaign, reproduced exactly here, measured sampling dispersion, not colour
+  The stored campaign, reproduced exactly here, measured sampling dispersion, not colour
   co-admissibility.
-  Its verdict and its physical interpretation are withdrawn; the diagnostic's limits, now proved,
+  Its colour verdict and physical interpretation are withdrawn; the diagnostic's proved limits
   are this record's result.
 
   \paragraph{Code and data.}
-  In the repository \url{https://github.com/Cosmochrony/o32}, the reproducible path of this version is
+  In the repository \url{https://github.com/Cosmochrony/o32}, the reproducible path is
   \texttt{code/sigma\_freq.py} and \texttt{code/v2/}, with the outputs and logs it produced (usage and
   dependencies in \texttt{code/integration.md}).
-  The version-1.5 campaign code and stored arrays are in \texttt{code/v1.5-legacy/}, with a status note:
-  they reproduce a historical analysis whose interpretation this version invalidates, and the verdict
+  The stored campaign code and arrays are in \texttt{code/v1.5-legacy/}, with a status note:
+  they reproduce an analysis whose colour interpretation is invalid, and the verdict
   strings they print are withdrawn.
 
   \clearpage

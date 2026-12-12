@@ -4,13 +4,11 @@
 
 O32 — Spectral Admissibility Sub-programme.
 
-## Status of version 2.0
+## Diagnostic status
 
-Version 2.0 **replaces version 1.5 and invalidates its interpretation**. Version 1.5 presented a numerical campaign as a
-test of hypothesis $[\mathrm{H\text{-}color}]$ and read it as support for an $\mathrm{SU}(3)$ colour structure. That
-claim is withdrawn: the diagnostic cannot test $[\mathrm{H\text{-}color}]$, and this record now proves why.
-
-Earlier versions remain available in the Zenodo version history for traceability.
+The diagnostic cannot test hypothesis $[\mathrm{H\text{-}color}]$ or support an SU(3) colour
+identification. The exact invariance and its law consequence explain this limitation.
+The colour interpretation is withdrawn; the hypothesis itself is neither confirmed nor refuted.
 
 ## Abstract
 
@@ -27,7 +25,7 @@ laws that do not depend on which characters are compared: colour triplets, conju
 are indistinguishable, as null controls at $q=61$ and $q=151$ confirm. The relation
 $\delta_{\mathrm{tri}}\approx3\delta_c$ is an identity of least-squares fitting.
 
-The stored version-1.5 campaign is reproduced exactly. Its calibration mixed two averaging conventions, and its three
+The stored campaign is reproduced exactly. Its calibration mixed two averaging conventions, and its three
 noise floors correspond to three conventions (zero-padded, truncated, and an unstored $M=20$ run); rebuilt on shells unaffected by rank saturation, it gives comparable ratios for all three kinds of
 character sets.
 
@@ -37,17 +35,17 @@ character sets.
   $\lambda\in(\mathbb{Z}/q\mathbb{Z})^*$ and every shell $n$. The invariance is already stated in O12's exact rank formula; this
   record proves it from the single-frequency structure and draws its consequence for the campaign observables.
 - **Corollary (character-independent law).** Under the campaign's sampling law, $\sigma$ has the same distribution
-  for every first character; it replaces version 1.5's Proposition 1.
+  for every first character; no correction term is needed.
 - **Corollary (non-discrimination).** No statistic of the campaign's mean profiles separates colour triplets from
   any other set of characters.
 - **Proposition (slope additivity).** $\delta_{\mathrm{tri}}$ is the sum of the three fitted exponents on a common
   design, by linearity of least squares.
 - **Numerics.** Exact reproduction of the stored arrays; null controls; calibration rebuilt on usable shells.
 
-## Withdrawn from version 1.5
+## Unsupported interpretations
 
 - The claim that the campaign tests, confirms or supports $[\mathrm{H\text{-}color}]$, and the "passes" verdict.
-- Proposition 1 ($O(q^{-1})$ averaged co-admissibility) and the prediction $R_{\mathrm{var}}\propto q^{-1}$.
+- The claimed $O(q^{-1})$ averaged co-admissibility and the prediction $R_{\mathrm{var}}\propto q^{-1}$.
 - The reading of the pointwise, averaged and effective equalities as levels of $[\mathrm{H\text{-}color}]$, the
   rank level, their attribution to O31 (now a withdrawal notice), and the claim that the $\mathrm{SU}(3)$
   identification is analytically established.
@@ -74,10 +72,10 @@ colour orbit would need an observable that is not invariant under all units.
 
 ## Code
 
-- **Version 2.0 (reproducible path):** `code/sigma_freq.py` and `code/v2/` (null controls, rebuild, table), with
+- **Reproducible path:** `code/sigma_freq.py` and `code/v2/` (null controls, rebuild, table), with
   their JSON outputs and logs; usage and dependencies in `code/integration.md`.
-- **Version 1.5 (historical):** `code/v1.5-legacy/` (campaign pipeline, `spectral_O12.py`, stored arrays,
-  exact-check scripts). These reproduce an analysis whose interpretation version 2.0 invalidates; see the status
+- **Stored campaign:** `code/v1.5-legacy/` (campaign pipeline, `spectral_O12.py`, stored arrays,
+  exact-check scripts). These reproduce an analysis whose colour interpretation is invalid; see the status
   note `code/v1.5-legacy/README.md`.
 
 ## DOI
